@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['billboard']
+
+roboflow:
+  workspace: billboarddetection-vf47w
+  project: billboard-xlvz1-hwywc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/billboarddetection-vf47w/billboard-xlvz1-hwywc/dataset/1
