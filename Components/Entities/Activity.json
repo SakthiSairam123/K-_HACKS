@@ -1,0 +1,32 @@
+{
+  "name": "Activity",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "activity_type": {
+      "type": "string",
+      "enum": [
+        "detection",
+        "violation",
+        "complaint",
+        "review",
+        "achievement"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "billboard_id": {
+      "type": "string"
+    },
+    "points_earned": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "activity_type",
+    "description"
+  ]
+}

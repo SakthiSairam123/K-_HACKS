@@ -1,0 +1,114 @@
+{
+  "name": "BillboardReport",
+  "type": "object",
+  "properties": {
+    "location_lat": {
+      "type": "number",
+      "description": "Latitude of the billboard"
+    },
+    "location_lng": {
+      "type": "number",
+      "description": "Longitude of the billboard"
+    },
+    "distance_from_user": {
+      "type": "number",
+      "description": "Distance from user in meters"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL of the uploaded image"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "URL of the uploaded video"
+    },
+    "extracted_text": {
+      "type": "string",
+      "description": "OCR extracted text"
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        }
+      }
+    },
+    "bounding_box": {
+      "type": "object",
+      "properties": {
+        "top": {
+          "type": "number"
+        },
+        "bottom": {
+          "type": "number"
+        },
+        "left": {
+          "type": "number"
+        },
+        "right": {
+          "type": "number"
+        }
+      }
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "risk_score": {
+      "type": "number"
+    },
+    "damage_percent": {
+      "type": "number"
+    },
+    "rust_percent": {
+      "type": "number"
+    },
+    "tilt_percent": {
+      "type": "number"
+    },
+    "ocr_confidence": {
+      "type": "number"
+    },
+    "risk_factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "compliance_status": {
+      "type": "string",
+      "enum": [
+        "authorized",
+        "unauthorized",
+        "pending"
+      ]
+    },
+    "brand_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "under_review",
+        "violation",
+        "resolved"
+      ]
+    },
+    "points_awarded": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "location_lat",
+    "location_lng"
+  ]
+}

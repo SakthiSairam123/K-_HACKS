@@ -1,0 +1,30 @@
+{
+  "name": "Brand",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "description": "Name of the company"
+    },
+    "compliance_rate": {
+      "type": "number",
+      "description": "Compliance rate percentage"
+    },
+    "total_billboards": {
+      "type": "number",
+      "description": "Total billboard count"
+    },
+    "authorized_count": {
+      "type": "number"
+    },
+    "unauthorized_count": {
+      "type": "number"
+    },
+    "logo_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "company_name"
+  ]
+}

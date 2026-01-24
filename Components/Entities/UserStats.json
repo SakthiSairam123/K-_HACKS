@@ -1,0 +1,55 @@
+{
+  "name": "UserStats",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user"
+    },
+    "total_points": {
+      "type": "number",
+      "default": 0
+    },
+    "reports_submitted": {
+      "type": "number",
+      "default": 0
+    },
+    "current_level": {
+      "type": "number",
+      "default": 1
+    },
+    "monthly_points": {
+      "type": "number",
+      "default": 0
+    },
+    "achievements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "icon": {
+            "type": "string"
+          },
+          "unlockedAt": {
+            "type": "string"
+          },
+          "progress": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "rank": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}
